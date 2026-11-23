@@ -36,48 +36,48 @@ namespace DiskPulse.Migrations
 
                     b.HasIndex("StorageNodeId");
 
-                    b.ToTable("SizeHistories");
+                    b.ToTable("SizeHistories", (string)null);
 
                     b.HasData(
                         new
                         {
                             Id = 1,
-                            RecordedAt = new DateTime(2026, 11, 15, 19, 14, 49, 112, DateTimeKind.Local).AddTicks(167),
+                            RecordedAt = new DateTime(2026, 11, 20, 18, 0, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 1000000000L,
                             StorageNodeId = 1
                         },
                         new
                         {
                             Id = 2,
-                            RecordedAt = new DateTime(2026, 11, 16, 19, 14, 49, 113, DateTimeKind.Local).AddTicks(6088),
+                            RecordedAt = new DateTime(2026, 11, 21, 19, 15, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 1100000000L,
                             StorageNodeId = 1
                         },
                         new
                         {
                             Id = 3,
-                            RecordedAt = new DateTime(2026, 11, 15, 19, 14, 49, 113, DateTimeKind.Local).AddTicks(6107),
+                            RecordedAt = new DateTime(2026, 11, 20, 20, 10, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 2000000000L,
                             StorageNodeId = 2
                         },
                         new
                         {
                             Id = 4,
-                            RecordedAt = new DateTime(2026, 11, 16, 19, 14, 49, 113, DateTimeKind.Local).AddTicks(6110),
+                            RecordedAt = new DateTime(2026, 11, 21, 19, 0, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 2100000000L,
                             StorageNodeId = 2
                         },
                         new
                         {
                             Id = 5,
-                            RecordedAt = new DateTime(2026, 11, 15, 19, 14, 49, 113, DateTimeKind.Local).AddTicks(6111),
+                            RecordedAt = new DateTime(2026, 11, 20, 15, 0, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 500000000L,
                             StorageNodeId = 3
                         },
                         new
                         {
                             Id = 6,
-                            RecordedAt = new DateTime(2026, 11, 16, 19, 14, 49, 113, DateTimeKind.Local).AddTicks(6113),
+                            RecordedAt = new DateTime(2026, 11, 21, 16, 0, 0, 0, DateTimeKind.Unspecified),
                             SizeBytes = 600000000L,
                             StorageNodeId = 3
                         });
@@ -104,7 +104,7 @@ namespace DiskPulse.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("StorageNodes");
+                    b.ToTable("StorageNodes", (string)null);
 
                     b.HasData(
                         new
