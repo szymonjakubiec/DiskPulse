@@ -46,7 +46,12 @@
                                HorizontalAlignment="Stretch"
                                VerticalAlignment="Center"
                                TextAlignment="Center" />
+                    
                 </Border>
+                <TextBlock Text="{Binding NTFSMessage, UpdateSourceTrigger=PropertyChanged}"
+                           HorizontalAlignment="Stretch"
+                           VerticalAlignment="Center"
+                           TextAlignment="Center" />
             </StackPanel>
         </Grid>
         <Border Grid.Column="0"

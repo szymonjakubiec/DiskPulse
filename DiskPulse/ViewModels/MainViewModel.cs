@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -24,6 +25,18 @@ namespace DiskPulse.ViewModels
         public MainViewModel()
         {
             LoadStorageNodeList();
+            TestNtfsData();
+        }
+
+        private void TestNtfsData()
+        {
+            string path = "D:\\vms";
+            var fileList = new NTFSDirect.Enumerator(path, new[] { ".iso" });
+            foreach (string file in fileList)
+            {
+                FileInfo fileInfo = new(file);
+                NTFSMessage += fileInfo + Environment.NewLine;
+            }
         }
 
         private void LoadStorageNodeList()
@@ -47,6 +60,12 @@ namespace DiskPulse.ViewModels
         {
             get => _exampleMessage;
             set => SetProperty(ref _exampleMessage, value);
+        }
+        private string _ntfsMessage = string.Empty;
+        public string NTFSMessage
+        {
+            get => _ntfsMessage;
+            set => SetProperty(ref _ntfsMessage, value);
         }
     }
 }
